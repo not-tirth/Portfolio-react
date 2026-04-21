@@ -1,0 +1,38 @@
+.fixed-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1030;
+}
+
+.hero {
+  padding-top: 76px; /* Navbar height */
+  background: linear-gradient(135deg, #f8f9ff 0%, #e8f0fe 100%);
+}
+
+.navbar-brand:hover {
+  color: #667eea !important;
+}
+
+.nav-link.active {
+  color: #667eea !important;
+  font-weight: 600;
+}
+
+.card {
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.badge {
+  font-size: 0.9rem !important;
+}
+
+@media (max-width: 768px) {
+  .hero .display-4 {
+    font-size: 2.5rem;
+  }
+}
